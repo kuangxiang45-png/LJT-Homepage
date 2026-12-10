@@ -9,7 +9,7 @@ redirect_from:
 
 ## Personal Details
 
-I am **Junteng Liu**, a first-year PhD candidate at the **HKUST NLP Group**. My research focuses on **natural language processing** and **machine learning**.
+I am **Junteng Liu**, a first-year PhD candidate at the **HKUST NLP Group**. I graduated from **Shanghai Jiao Tong University (SJTU)** in June 2024. My research focuses on **natural language processing** and **machine learning**.
 
 ## Academic Background
 
@@ -41,14 +41,14 @@ I am **Junteng Liu**, a first-year PhD candidate at the **HKUST NLP Group**. My 
 
 ## Publications
 
-- **[SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond](/publication/2025-01-01-synlogic)** (arXiv, 2025) — First author. Co-authors: Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. Code is available on GitHub.
-- **[On the Perception Bottleneck of VLMs for Chart Understanding](/publication/2025-01-01-perception-bottleneck-vlms-chart-understanding)** (arXiv, 2025) — First author. Co-authors: Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He. Code is available on GitHub (Vision4Chart).
-- **[On the Universal Truthfulness Hyperplane Inside LLMs](/publication/2024-01-01-universal-truthfulness-hyperplane)** (EMNLP 2024) — First author. Co-authors: Shiqi Chen, Yu Cheng, Junxian He. Code is available on GitHub (Universal_Truthfulness_Hyperplane).
-- **[In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation](/publication/2024-01-01-in-context-sharpness)** (ICML 2024) — Co-author. Authors: Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He.
-- **[C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models](/publication/2023-01-01-c-eval)** (NeurIPS 2023) — Co-author. Authors: Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He.
-- **[Composing Parameter-Efficient Modules with Arithmetic Operations](/publication/2023-01-01-composing-parameter-efficient-modules)** (NeurIPS 2023) — Co-author. Authors: Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He.
+- **[SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond]({{ site.baseurl }}/publication/2025-01-01-synlogic)** (arXiv, 2025) — First author. Co-authors: Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. Code is available on GitHub.
+- **[On the Perception Bottleneck of VLMs for Chart Understanding]({{ site.baseurl }}/publication/2025-01-01-perception-bottleneck-vlms-chart-understanding)** (arXiv, 2025) — First author. Co-authors: Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He. Code is available on GitHub (Vision4Chart).
+- **[On the Universal Truthfulness Hyperplane Inside LLMs]({{ site.baseurl }}/publication/2024-01-01-universal-truthfulness-hyperplane)** (EMNLP 2024) — First author. Co-authors: Shiqi Chen, Yu Cheng, Junxian He. Code is available on GitHub (Universal_Truthfulness_Hyperplane).
+- **[In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation]({{ site.baseurl }}/publication/2024-01-01-in-context-sharpness)** (ICML 2024) — Co-author. Authors: Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He.
+- **[C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models]({{ site.baseurl }}/publication/2023-01-01-c-eval)** (NeurIPS 2023) — Co-author. Authors: Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He.
+- **[Composing Parameter-Efficient Modules with Arithmetic Operations]({{ site.baseurl }}/publication/2023-01-01-composing-parameter-efficient-modules)** (NeurIPS 2023) — Co-author. Authors: Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He.
 
-See the [publications page](/publications/) for more details.
+See the [publications page]({{ site.baseurl }}/publications/) for more details.
 
 ## Contact Information
 
